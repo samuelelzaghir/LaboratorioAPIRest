@@ -1,0 +1,24 @@
+{
+    "name": "samue/api-rest-jwt",
+    "description": "Laboratorio de API REST con JWT y seguridad PHP",
+    "type": "project",
+    "require": {
+        "firebase/php-jwt": "^6.10"
+    },
+    "autoload": {
+        "psr-4": {
+            "Samue\\ApiRestJwt\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Samuel El Zaghir",
+            "email": "elzaghirsamuel@gmail.com"
+        }
+    ],
+    "config": {
+        "audit": {
+            "block-insecure": false
+        }
+    }
+}
